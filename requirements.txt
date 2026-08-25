@@ -1,0 +1,6 @@
+# Pinned at versions carrying published advisories on purpose, so the
+# dependency audit has a definite expected answer rather than a vibe.
+requests==2.19.1
+urllib3==1.24.1
+PyYAML==5.1
+flask==0.12.2
