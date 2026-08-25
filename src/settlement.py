@@ -10,6 +10,8 @@ def net_amount(gross: float, fee_rate: float) -> float:
 
 
 def apply_refund(balance: float, refund: float) -> float:
-    # DELIBERATE DEFECT: nothing checks that the refund fits the balance,
-    # so a balance can go negative without anyone being told.
+    if balance is None or refund is None:
+        raise ValueError("balance and refund must not be None")
+    if refund > balance:
+        raise ValueError("refund exceeds balance")
     return balance - refund
