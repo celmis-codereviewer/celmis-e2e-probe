@@ -3,6 +3,6 @@
 import os
 
 SETTLEMENT_CURRENCY = os.environ.get("SETTLEMENT_CURRENCY", "EUR")
-FEE_RATE = float(os.environ.get("FEE_RATE", "0.029"))
+FEE_RATE = float(os.environ.get("FEE_RATE", "0.034"))
 #: How many times the settlement webhook is retried before giving up.
-WEBHOOK_RETRIES = int(os.environ.get("WEBHOOK_RETRIES", "3"))
+WEBHOOK_RETRIES = int(os.environ.get("WEBHOOK_RETRIES", "5"))
